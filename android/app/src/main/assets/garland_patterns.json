@@ -1,0 +1,1640 @@
+[
+ {
+  "id": 0,
+  "name_en": "Auto Play",
+  "name_ru": "Автоперебор",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 1,
+  "name_en": "Magic Forward",
+  "name_ru": "Магия вперёд",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 2,
+  "name_en": "Magic Back",
+  "name_ru": "Магия назад",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 212,
+  "name_en": "7-Color Energy",
+  "name_ru": "Энергия 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 193,
+  "name_en": "7-Color Jump",
+  "name_ru": "Прыжки 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 194,
+  "name_en": "R-G-B Jump",
+  "name_ru": "Прыжки R-G-B",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 195,
+  "name_en": "Y-C-P Jump",
+  "name_ru": "Прыжки Y-C-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 196,
+  "name_en": "7-Color Strobe",
+  "name_ru": "Стробоскоп 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 197,
+  "name_en": "R-G-B Strobe",
+  "name_ru": "Стробоскоп R-G-B",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 198,
+  "name_en": "Y-C-P Strobe",
+  "name_ru": "Стробоскоп Y-C-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 199,
+  "name_en": "7-Color Gradual",
+  "name_ru": "Плавные переливы 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 200,
+  "name_en": "R-Y Gradual",
+  "name_ru": "Плавный переход R-Y",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 201,
+  "name_en": "R-P Gradual",
+  "name_ru": "Плавный переход R-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 202,
+  "name_en": "G-C Gradual",
+  "name_ru": "Плавный переход G-C",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 203,
+  "name_en": "G-Y Gradual",
+  "name_ru": "Плавный переход G-Y",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 204,
+  "name_en": "B-P Gradual",
+  "name_ru": "Плавный переход B-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 205,
+  "name_en": "Red Marquee",
+  "name_ru": "Красная бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 206,
+  "name_en": "Green Marquee",
+  "name_ru": "Зелёная бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 207,
+  "name_en": "Blue Marquee",
+  "name_ru": "Синяя бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 208,
+  "name_en": "Yellow Marquee",
+  "name_ru": "Жёлтая бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 209,
+  "name_en": "Cyan Marquee",
+  "name_ru": "Бирюзовая бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 210,
+  "name_en": "Purple Marquee",
+  "name_ru": "Пурпурная бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 211,
+  "name_en": "White Marquee",
+  "name_ru": "Белая бегущая строка",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 77,
+  "name_en": "7-Color Race",
+  "name_ru": "Гонка 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 78,
+  "name_en": "7-Color Race Back",
+  "name_ru": "Гонка 7 цветов (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 79,
+  "name_en": "R-G-B Race",
+  "name_ru": "Гонка R-G-B",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 80,
+  "name_en": "R-G-B Race Back",
+  "name_ru": "Гонка R-G-B (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 81,
+  "name_en": "Y-C-P Race",
+  "name_ru": "Гонка Y-C-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 82,
+  "name_en": "Y-C-P Race Back",
+  "name_ru": "Гонка Y-C-P (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 83,
+  "name_en": "7-Color Wave",
+  "name_ru": "Волна 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 84,
+  "name_en": "7-Color Wave Back",
+  "name_ru": "Волна 7 цветов (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 85,
+  "name_en": "R-G-B Wave",
+  "name_ru": "Волна R-G-B",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 86,
+  "name_en": "R-G-B Wave Back",
+  "name_ru": "Волна R-G-B (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 87,
+  "name_en": "Y-C-P Wave",
+  "name_ru": "Волна Y-C-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 88,
+  "name_en": "Y-C-P Wave Back",
+  "name_ru": "Волна Y-C-P (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 181,
+  "name_en": "7-Color Flush",
+  "name_ru": "Заливка 7 цветов",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 182,
+  "name_en": "7-Color Flush Back",
+  "name_ru": "Заливка 7 цветов (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 183,
+  "name_en": "R-G-B Flush",
+  "name_ru": "Заливка R-G-B",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 184,
+  "name_en": "R-G-B Flush Back",
+  "name_ru": "Заливка R-G-B (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 185,
+  "name_en": "Y-C-P Flush",
+  "name_ru": "Заливка Y-C-P",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 186,
+  "name_en": "Y-C-P Flush Back",
+  "name_ru": "Заливка Y-C-P (реверс)",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 187,
+  "name_en": "7-Color Flush Close",
+  "name_ru": "Заливка 7 цветов · закрытие",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 188,
+  "name_en": "7-Color Flush Open",
+  "name_ru": "Заливка 7 цветов · раскрытие",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 189,
+  "name_en": "R-G-B Flush Close",
+  "name_ru": "Заливка R-G-B · закрытие",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 190,
+  "name_en": "R-G-B Flush Open",
+  "name_ru": "Заливка R-G-B · раскрытие",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 191,
+  "name_en": "Y-C-P Flush Close",
+  "name_ru": "Заливка Y-C-P · закрытие",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 192,
+  "name_en": "Y-C-P Flush Open",
+  "name_ru": "Заливка Y-C-P · раскрытие",
+  "tab": "Basic",
+  "tab_ru": "Базовые"
+ },
+ {
+  "id": 57,
+  "name_en": "7-Color Close",
+  "name_ru": "7 цветов: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 58,
+  "name_en": "7-Color Open",
+  "name_ru": "7 цветов: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 59,
+  "name_en": "R-G-B Close",
+  "name_ru": "R-G-B: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 60,
+  "name_en": "R-G-B Open",
+  "name_ru": "R-G-B: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 61,
+  "name_en": "Y-C-P Close",
+  "name_ru": "Y-C-P: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 62,
+  "name_en": "Y-C-P Open",
+  "name_ru": "Y-C-P: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 63,
+  "name_en": "Red Close",
+  "name_ru": "Красный: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 64,
+  "name_en": "Red Open",
+  "name_ru": "Красный: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 65,
+  "name_en": "Green Close",
+  "name_ru": "Зелёный: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 66,
+  "name_en": "Green Open",
+  "name_ru": "Зелёный: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 67,
+  "name_en": "Blue Close",
+  "name_ru": "Синий: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 68,
+  "name_en": "Blue Open",
+  "name_ru": "Синий: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 69,
+  "name_en": "Yellow Close",
+  "name_ru": "Жёлтый: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 70,
+  "name_en": "Yellow Open",
+  "name_ru": "Жёлтый: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 71,
+  "name_en": "Cyan Close",
+  "name_ru": "Бирюзовый: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 72,
+  "name_en": "Cyan Open",
+  "name_ru": "Бирюзовый: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 73,
+  "name_en": "Purple Close",
+  "name_ru": "Пурпурный: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 74,
+  "name_en": "Purple Open",
+  "name_ru": "Пурпурный: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 75,
+  "name_en": "White Close",
+  "name_ru": "Белый: закрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 76,
+  "name_en": "White Open",
+  "name_ru": "Белый: раскрытие",
+  "tab": "Curtain",
+  "tab_ru": "Занавес"
+ },
+ {
+  "id": 3,
+  "name_en": "7-Color Trans",
+  "name_ru": "Переход 7 цветов",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 4,
+  "name_en": "7-Color Trans Back",
+  "name_ru": "Переход 7 цветов (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 5,
+  "name_en": "R-G-B Trans",
+  "name_ru": "Переход R-G-B",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 6,
+  "name_en": "R-G-B Trans Back",
+  "name_ru": "Переход R-G-B (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 7,
+  "name_en": "Y-C-P Trans",
+  "name_ru": "Переход Y-C-P",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 8,
+  "name_en": "Y-C-P Trans Back",
+  "name_ru": "Переход Y-C-P (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 9,
+  "name_en": "6-Color to Red",
+  "name_ru": "Переход 6 цветов → красный",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 10,
+  "name_en": "6-Color to Red Back",
+  "name_ru": "Переход 6 цветов → красный (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 11,
+  "name_en": "6-Color to Green",
+  "name_ru": "Переход 6 цветов → зелёный",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 12,
+  "name_en": "6-Color to Green Back",
+  "name_ru": "Переход 6 цветов → зелёный (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 13,
+  "name_en": "6-Color to Blue",
+  "name_ru": "Переход 6 цветов → синий",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 14,
+  "name_en": "6-Color to Blue Back",
+  "name_ru": "Переход 6 цветов → синий (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 15,
+  "name_en": "6-Color to Cyan",
+  "name_ru": "Переход 6 цветов → бирюзовый",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 16,
+  "name_en": "6-Color to Cyan Back",
+  "name_ru": "Переход 6 цветов → бирюзовый (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 17,
+  "name_en": "6-Color to Yellow",
+  "name_ru": "Переход 6 цветов → жёлтый",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 18,
+  "name_en": "6-Color to Yellow Back",
+  "name_ru": "Переход 6 цветов → жёлтый (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 19,
+  "name_en": "6-Color to Purple",
+  "name_ru": "Переход 6 цветов → пурпурный",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 20,
+  "name_en": "6-Color to Purple Back",
+  "name_ru": "Переход 6 цветов → пурпурный (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 21,
+  "name_en": "6-Color to White",
+  "name_ru": "Переход 6 цветов → белый",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 22,
+  "name_en": "6-Color to White Back",
+  "name_ru": "Переход 6 цветов → белый (реверс)",
+  "tab": "Trans",
+  "tab_ru": "Переходы"
+ },
+ {
+  "id": 39,
+  "name_en": "7-Color Water",
+  "name_ru": "Ручей: 7 цветов",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 40,
+  "name_en": "7-Color Water Back",
+  "name_ru": "Ручей: 7 цветов (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 41,
+  "name_en": "R-G-B Water",
+  "name_ru": "Ручей: R-G-B",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 42,
+  "name_en": "R-G-B Water Back",
+  "name_ru": "Ручей: R-G-B (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 43,
+  "name_en": "Y-C-P Water",
+  "name_ru": "Ручей: Y-C-P",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 44,
+  "name_en": "Y-C-P Water Back",
+  "name_ru": "Ручей: Y-C-P (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 45,
+  "name_en": "R-G Water",
+  "name_ru": "Ручей: R-G",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 46,
+  "name_en": "R-G Water Back",
+  "name_ru": "Ручей: R-G (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 47,
+  "name_en": "G-B Water",
+  "name_ru": "Ручей: G-B",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 48,
+  "name_en": "G-B Water Back",
+  "name_ru": "Ручей: G-B (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 49,
+  "name_en": "Y-B Water",
+  "name_ru": "Ручей: Y-B",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 50,
+  "name_en": "Y-B Water Back",
+  "name_ru": "Ручей: Y-B (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 51,
+  "name_en": "Y-C Water",
+  "name_ru": "Ручей: Y-C",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 52,
+  "name_en": "Y-C Water Back",
+  "name_ru": "Ручей: Y-C (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 53,
+  "name_en": "C-P Water",
+  "name_ru": "Ручей: C-P",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 54,
+  "name_en": "C-P Water Back",
+  "name_ru": "Ручей: C-P (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 55,
+  "name_en": "White Water",
+  "name_ru": "Ручей: белый",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 56,
+  "name_en": "White Water Back",
+  "name_ru": "Ручей: белый (реверс)",
+  "tab": "Water",
+  "tab_ru": "Ручей"
+ },
+ {
+  "id": 143,
+  "name_en": "W-R-W Flow",
+  "name_ru": "Поток W-R-W",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 144,
+  "name_en": "W-R-W Flow Back",
+  "name_ru": "Поток W-R-W (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 145,
+  "name_en": "W-G-W Flow",
+  "name_ru": "Поток W-G-W",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 146,
+  "name_en": "W-G-W Flow Back",
+  "name_ru": "Поток W-G-W (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 147,
+  "name_en": "W-B-W Flow",
+  "name_ru": "Поток W-B-W",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 148,
+  "name_en": "W-B-W Flow Back",
+  "name_ru": "Поток W-B-W (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 149,
+  "name_en": "W-Y-W Flow",
+  "name_ru": "Поток W-Y-W",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 150,
+  "name_en": "W-Y-W Flow Back",
+  "name_ru": "Поток W-Y-W (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 151,
+  "name_en": "W-C-W Flow",
+  "name_ru": "Поток W-C-W",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 152,
+  "name_en": "W-C-W Flow Back",
+  "name_ru": "Поток W-C-W (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 153,
+  "name_en": "W-P-W Flow",
+  "name_ru": "Поток W-P-W",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 154,
+  "name_en": "W-P-W Flow Back",
+  "name_ru": "Поток W-P-W (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 155,
+  "name_en": "R-W-R Flow",
+  "name_ru": "Поток R-W-R",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 156,
+  "name_en": "R-W-R Flow Back",
+  "name_ru": "Поток R-W-R (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 157,
+  "name_en": "G-W-G Flow",
+  "name_ru": "Поток G-W-G",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 158,
+  "name_en": "G-W-G Flow Back",
+  "name_ru": "Поток G-W-G (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 159,
+  "name_en": "B-W-B Flow",
+  "name_ru": "Поток B-W-B",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 160,
+  "name_en": "B-W-B Flow Back",
+  "name_ru": "Поток B-W-B (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 161,
+  "name_en": "Y-W-Y Flow",
+  "name_ru": "Поток Y-W-Y",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 162,
+  "name_en": "Y-W-Y Flow Back",
+  "name_ru": "Поток Y-W-Y (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 163,
+  "name_en": "C-W-C Flow",
+  "name_ru": "Поток C-W-C",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 164,
+  "name_en": "C-W-C Flow Back",
+  "name_ru": "Поток C-W-C (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 165,
+  "name_en": "P-W-P Flow",
+  "name_ru": "Поток P-W-P",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 166,
+  "name_en": "P-W-P Flow Back",
+  "name_ru": "Поток P-W-P (реверс)",
+  "tab": "Flow",
+  "tab_ru": "Поток"
+ },
+ {
+  "id": 23,
+  "name_en": "7-Color Tail",
+  "name_ru": "Шлейф: 7 цветов",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 24,
+  "name_en": "7-Color Tail Back",
+  "name_ru": "Шлейф: 7 цветов (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 25,
+  "name_en": "Red Tail",
+  "name_ru": "Шлейф: красный",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 26,
+  "name_en": "Red Tail Back",
+  "name_ru": "Шлейф: красный (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 27,
+  "name_en": "Green Tail",
+  "name_ru": "Шлейф: зелёный",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 28,
+  "name_en": "Green Tail Back",
+  "name_ru": "Шлейф: зелёный (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 29,
+  "name_en": "Blue Tail",
+  "name_ru": "Шлейф: синий",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 30,
+  "name_en": "Blue Tail Back",
+  "name_ru": "Шлейф: синий (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 31,
+  "name_en": "Yellow Tail",
+  "name_ru": "Шлейф: жёлтый",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 32,
+  "name_en": "Yellow Tail Back",
+  "name_ru": "Шлейф: жёлтый (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 33,
+  "name_en": "Cyan Tail",
+  "name_ru": "Шлейф: бирюзовый",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 34,
+  "name_en": "Cyan Tail Back",
+  "name_ru": "Шлейф: бирюзовый (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 35,
+  "name_en": "Purple Tail",
+  "name_ru": "Шлейф: пурпурный",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 36,
+  "name_en": "Purple Tail Back",
+  "name_ru": "Шлейф: пурпурный (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 37,
+  "name_en": "White Tail",
+  "name_ru": "Шлейф: белый",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 38,
+  "name_en": "White Tail Back",
+  "name_ru": "Шлейф: белый (реверс)",
+  "tab": "Tail",
+  "tab_ru": "Шлейф"
+ },
+ {
+  "id": 89,
+  "name_en": "Red Running",
+  "name_ru": "Бег: красный",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 91,
+  "name_en": "Green Running",
+  "name_ru": "Бег: зелёный",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 93,
+  "name_en": "Blue Running",
+  "name_ru": "Бег: синий",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 95,
+  "name_en": "Yellow Running",
+  "name_ru": "Бег: жёлтый",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 97,
+  "name_en": "Cyan Running",
+  "name_ru": "Бег: бирюзовый",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 99,
+  "name_en": "Purple Running",
+  "name_ru": "Бег: пурпурный",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 101,
+  "name_en": "White Running",
+  "name_ru": "Бег: белый",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 103,
+  "name_en": "7-Color Running",
+  "name_ru": "Бег: 7 цветов",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 105,
+  "name_en": "R-G-B Running",
+  "name_ru": "Бег: R-G-B",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 107,
+  "name_en": "Y-C-P Running",
+  "name_ru": "Бег: Y-C-P",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 109,
+  "name_en": "B-P-C-Y Running",
+  "name_ru": "Бег: B-P-C-Y",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 111,
+  "name_en": "B-G-C-Y Running",
+  "name_ru": "Бег: B-G-C-Y",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 113,
+  "name_en": "Red-Dot in White Running",
+  "name_ru": "Красная точка в белом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 115,
+  "name_en": "Green-Dot in Red Running",
+  "name_ru": "Зелёная точка в красном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 117,
+  "name_en": "Blue-Dot in Green Running",
+  "name_ru": "Синяя точка в зелёном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 119,
+  "name_en": "Yellow-Dot in Blue Running",
+  "name_ru": "Жёлтая точка в синем · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 121,
+  "name_en": "Cyan-Dot in Yellow Running",
+  "name_ru": "Бирюзовая точка в жёлтом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 123,
+  "name_en": "Purple-Dot in Cyan Running",
+  "name_ru": "Пурпурная точка в бирюзовом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 125,
+  "name_en": "White-Dot in Purple Running",
+  "name_ru": "Белая точка в пурпурном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 127,
+  "name_en": "White-Dot in Red Running",
+  "name_ru": "Белая точка в красном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 129,
+  "name_en": "7-Color in Red Running",
+  "name_ru": "7 цветов в красном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 131,
+  "name_en": "7-Color in Green Running",
+  "name_ru": "7 цветов в зелёном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 133,
+  "name_en": "7-Color in Blue Running",
+  "name_ru": "7 цветов в синем · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 135,
+  "name_en": "7-Color in Yellow Running",
+  "name_ru": "7 цветов в жёлтом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 137,
+  "name_en": "7-Color in Cyan Running",
+  "name_ru": "7 цветов в бирюзовом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 139,
+  "name_en": "7-Color in Purple Running",
+  "name_ru": "7 цветов в пурпурном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 141,
+  "name_en": "7-Color in White Running",
+  "name_ru": "7 цветов в белом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 167,
+  "name_en": "Green-Dot in Blue Running",
+  "name_ru": "Зелёная точка в синем · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 169,
+  "name_en": "Green-Dot in Red Running",
+  "name_ru": "Зелёная точка в красном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 171,
+  "name_en": "Red-Dot in Blue Running",
+  "name_ru": "Красная точка в синем · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 173,
+  "name_en": "Cyan-Dot in Yellow Running",
+  "name_ru": "Бирюзовая точка в жёлтом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 175,
+  "name_en": "Yellow-Dot in Purple Running",
+  "name_ru": "Жёлтая точка в пурпурном · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 177,
+  "name_en": "White-Dot in Yellow Running",
+  "name_ru": "Белая точка в жёлтом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 179,
+  "name_en": "Yellow-Dot in White Running",
+  "name_ru": "Жёлтая точка в белом · бег",
+  "tab": "Run",
+  "tab_ru": "Бег"
+ },
+ {
+  "id": 90,
+  "name_en": "Red Run Back",
+  "name_ru": "Бег назад: красный",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 92,
+  "name_en": "Green Run Back",
+  "name_ru": "Бег назад: зелёный",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 94,
+  "name_en": "Blue Run Back",
+  "name_ru": "Бег назад: синий",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 96,
+  "name_en": "Yellow Run Back",
+  "name_ru": "Бег назад: жёлтый",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 98,
+  "name_en": "Cyan Run Back",
+  "name_ru": "Бег назад: бирюзовый",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 100,
+  "name_en": "Purple Run Back",
+  "name_ru": "Бег назад: пурпурный",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 102,
+  "name_en": "White Run Back",
+  "name_ru": "Бег назад: белый",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 104,
+  "name_en": "7-Color Run Back",
+  "name_ru": "Бег назад: 7 цветов",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 106,
+  "name_en": "R-G-B Run Back",
+  "name_ru": "Бег назад: R-G-B",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 108,
+  "name_en": "Y-C-P Run Back",
+  "name_ru": "Бег назад: Y-C-P",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 110,
+  "name_en": "B-P-C-Y Run Back",
+  "name_ru": "Бег назад: B-P-C-Y",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 112,
+  "name_en": "B-G-C-Y Run Back",
+  "name_ru": "Бег назад: B-G-C-Y",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 114,
+  "name_en": "Red-Dot in White Run Back",
+  "name_ru": "Красная точка в белом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 116,
+  "name_en": "Green-Dot in Red Run Back",
+  "name_ru": "Зелёная точка в красном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 118,
+  "name_en": "Blue-Dot in Green Run Back",
+  "name_ru": "Синяя точка в зелёном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 120,
+  "name_en": "Yellow-Dot in Blue Run Back",
+  "name_ru": "Жёлтая точка в синем · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 122,
+  "name_en": "Cyan-Dot in Yellow Run Back",
+  "name_ru": "Бирюзовая точка в жёлтом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 124,
+  "name_en": "Purple-Dot in Cyan Run Back",
+  "name_ru": "Пурпурная точка в бирюзовом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 126,
+  "name_en": "White-Dot in Purple Run Back",
+  "name_ru": "Белая точка в пурпурном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 128,
+  "name_en": "White-Dot in Red Run Back",
+  "name_ru": "Белая точка в красном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 130,
+  "name_en": "7-Color in Red Run Back",
+  "name_ru": "7 цветов в красном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 132,
+  "name_en": "7-Color in Green Run Back",
+  "name_ru": "7 цветов в зелёном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 134,
+  "name_en": "7-Color in Blue Run Back",
+  "name_ru": "7 цветов в синем · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 136,
+  "name_en": "7-Color in Yellow Run Back",
+  "name_ru": "7 цветов в жёлтом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 138,
+  "name_en": "7-Color in Cyan Run Back",
+  "name_ru": "7 цветов в бирюзовом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 140,
+  "name_en": "7-Color in Purple Run Back",
+  "name_ru": "7 цветов в пурпурном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 142,
+  "name_en": "7-Color in White Run Back",
+  "name_ru": "7 цветов в белом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 168,
+  "name_en": "Green-Dot in Blue Run Back",
+  "name_ru": "Зелёная точка в синем · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 170,
+  "name_en": "Green-Dot in Red Run Back",
+  "name_ru": "Зелёная точка в красном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 172,
+  "name_en": "Red-Dot in Blue Run Back",
+  "name_ru": "Красная точка в синем · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 174,
+  "name_en": "Cyan-Dot in Yellow Run Back",
+  "name_ru": "Бирюзовая точка в жёлтом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 176,
+  "name_en": "Yellow-Dot in Purple Run Back",
+  "name_ru": "Жёлтая точка в пурпурном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 178,
+  "name_en": "Yellow-Dot in Purple Run Back",
+  "name_ru": "Жёлтая точка в пурпурном · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 180,
+  "name_en": "White-Dot in Yellow Run Back",
+  "name_ru": "Белая точка в жёлтом · бег назад",
+  "tab": "RunBack",
+  "tab_ru": "Бег назад"
+ },
+ {
+  "id": 213,
+  "name_en": "Special seven-color opening at 25 point",
+  "name_ru": "7 цветов: раскрытие на 25 точках",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 214,
+  "name_en": "Orange red dark bright dark filtered running water",
+  "name_ru": "Оранжево-красный: тёмный → яркий → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 215,
+  "name_en": "Yellow green dark bright dark filtered running water",
+  "name_ru": "Жёлто-зелёный: тёмный → яркий → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 216,
+  "name_en": "Green dark bright dark filtered running water",
+  "name_ru": "Зелёный: тёмный → яркий → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 217,
+  "name_en": "Green blue dark bright dark filtered running water",
+  "name_ru": "Зелёно-синий: тёмный → яркий → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 218,
+  "name_en": "Blue dark bright dark filtered running water",
+  "name_ru": "Синий: тёмный → яркий → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 219,
+  "name_en": "Purple dark light dark filtered running water",
+  "name_ru": "Пурпурный: тёмный → светлый → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 220,
+  "name_en": "Red dark bright dark filtered running water",
+  "name_ru": "Красный: тёмный → яркий → тёмный, ручей",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 221,
+  "name_en": "Seven-color stacking",
+  "name_ru": "Наслоение 7 цветов",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 222,
+  "name_en": "Orange stacking",
+  "name_ru": "Оранжевое наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 223,
+  "name_en": "Yellow-green stacking",
+  "name_ru": "Жёлто-зелёное наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 224,
+  "name_en": "Green stacking",
+  "name_ru": "Зелёное наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 225,
+  "name_en": "Cyan-blue stacking",
+  "name_ru": "Бирюзово-синее наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 226,
+  "name_en": "Blue stacking",
+  "name_ru": "Синее наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 227,
+  "name_en": "Purple stacking",
+  "name_ru": "Пурпурное наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 228,
+  "name_en": "Red stacking",
+  "name_ru": "Красное наслоение",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 229,
+  "name_en": "Colorful gradient",
+  "name_ru": "Радужный градиент",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 230,
+  "name_en": "Colorful transition",
+  "name_ru": "Радужный переход",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 231,
+  "name_en": "Red-purple transition",
+  "name_ru": "Красно-пурпурный переход",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 232,
+  "name_en": "Yellow-white transition",
+  "name_ru": "Жёлто-белый переход",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ },
+ {
+  "id": 233,
+  "name_en": "Yellow-orange transition",
+  "name_ru": "Жёлто-оранжевый переход",
+  "tab": "Other",
+  "tab_ru": "Другое"
+ }
+]

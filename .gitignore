@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+dist-test/
+release/
+*.spec
+!packaging/*.spec
+.artisha-glow-data/
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/app/build/
+*.jks
+keystore.properties
